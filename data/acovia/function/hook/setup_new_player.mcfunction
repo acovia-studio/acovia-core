@@ -29,4 +29,4 @@ give @s minecraft:yellow_shulker_box[minecraft:container=[\
     {slot:23b,item:{id:"minecraft:golden_apple",count:8}},\
     {slot:24b,item:{id:"minecraft:ender_pearl",count:8}},\
     {slot:25b,item:{id:"minecraft:ender_chest",count:1}}\
-],item_name={"text":"Acovia Starter Kit","color":"#ff8f00"}]
+],minecraft:item_name={"text":"Acovia Starter Kit","color":"#ff8f00"}]

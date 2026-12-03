@@ -1,16 +1,16 @@
 {
   "criteria": {
-    "join_acovia": {
+    "welcome_to_acovia": {
       "trigger": "minecraft:impossible"
     }
   },
   "display": {
     "description": "Join Acovia!",
     "title": "Welcome To Acovia!",
-    "icon": "nether_star",
-    "background": "block/redstone_block"
+    "icon": "minecraft:nether_star",
+    "background": "minecraft:block/redstone_block"
   },
   "rewards": {
-    "function": "acovia:player/setup_new_player"
+    "function": "acovia:hook/advancement/join_acovia"
   }
 }

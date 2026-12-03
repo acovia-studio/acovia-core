@@ -22,11 +22,11 @@
     "minecraft:hit_block": [
       {
         "effect": {
-          "type": "run_function",
-          "function": "acovia:enchantment/lightning_hit_block"
+          "type": "minecraft:run_function",
+          "function": "acovia:hook/enchantment/lightning_hit_block"
         },
         "requirements": {
-          "type": "entity_properties",
+          "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
             "nbt": {
@@ -41,13 +41,13 @@
     "minecraft:post_attack": [
       {
         "effect": {
-          "type": "run_function",
-          "function": "acovia:enchantment/strike_lightning"
+          "type": "minecraft:run_function",
+          "function": "acovia:hook/enchantment/strike_lightning"
         },
         "affected": "victim",
         "enchanted": "attacker",
         "requirements": {
-          "type": "damage_source_properties",
+          "type": "minecraft:damage_source_properties",
           "predicate": {
             "is_direct": false
           }

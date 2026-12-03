@@ -4,8 +4,8 @@
   "temperature_modifier": "none",
   "downfall": 0.7,
   "attributes": {
-    "visual/sky_color": "#cfc3af",
-    "visual/fog_color": "#cfc3af"
+    "minecraft:visual/sky_color": "#cfc3af",
+    "minecraft:visual/fog_color": "#cfc3af"
   },
   "effects": {
     "water_color": "#7f9fcf"

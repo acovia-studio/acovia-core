@@ -1,35 +1,64 @@
 {
-  "type": "all_of",
-  "terms": [
-    {
-      "type": "minecraft:entity_properties",
-      "entity": "this",
-      "predicate": {
-        "minecraft:location": {
-          "dimension": "minecraft:overworld"
-        }
-      }
-    },
-    {
-      "type": "inverted",
-      "term": {
+  "type": "minecraft:inverted",
+  "term": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
         "type": "minecraft:entity_properties",
         "entity": "this",
         "predicate": {
           "minecraft:location": {
-            "position": {
-              "x": {
-                "min": -496,
-                "max": 496
-              },
-              "z": {
-                "min": -496,
-                "max": 496
+            "dimension": "minecraft:overworld"
+          }
+        }
+      },
+      {
+        "type": "minecraft:any_of",
+        "terms": [
+          {
+            "type": "minecraft:inverted",
+            "term": {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:location": {
+                  "position": {
+                    "x": {
+                      "min": -496,
+                      "max": 496
+                    },
+                    "z": {
+                      "min": -496,
+                      "max": 496
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "minecraft:inverted",
+            "term": {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:location": {
+                  "position": {
+                    "x": {
+                      "min": 4096,
+                      "max": 6144
+                    },
+                    "z": {
+                      "min": -1024,
+                      "max": 1024
+                    }
+                  }
+                }
               }
             }
           }
-        }
+        ]
       }
-    }
-  ]
+    ]
+  }
 }

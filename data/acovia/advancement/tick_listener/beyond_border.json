@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "beyond_border": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": "acovia:is_beyond_border"
+      }
+    }
+  },
+  "rewards": {
+    "function": "acovia:hook/advancement/punishment"
+  }
+}

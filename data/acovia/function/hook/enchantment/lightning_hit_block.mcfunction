@@ -1,0 +1,1 @@
+execute at @e[distance=..3,sort=nearest,type=!minecraft:arrow,limit=1] run summon minecraft:lightning_bolt

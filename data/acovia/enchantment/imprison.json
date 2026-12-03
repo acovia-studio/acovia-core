@@ -27,8 +27,8 @@
     "minecraft:post_attack": [
       {
         "effect": {
-          "type": "run_function",
-          "function": "acovia:enchantment/imprison_target"
+          "type": "minecraft:run_function",
+          "function": "acovia:hook/enchantment/imprison_target"
         },
         "affected": "victim",
         "enchanted": "attacker"

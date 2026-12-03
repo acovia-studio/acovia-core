@@ -1,5 +1,5 @@
 {
-  "feature": "forest_rock",
+  "feature": "minecraft:forest_rock",
   "placement": [
     {
       "type": "minecraft:rarity_filter",
@@ -17,10 +17,10 @@
       "max_water_depth": 0
     },
     {
-      "type": "block_predicate_filter",
+      "type": "minecraft:block_predicate_filter",
       "predicate": {
-        "type": "matching_block_tag",
-        "tag": "air"
+        "type": "minecraft:matching_block_tag",
+        "tag": "minecraft:air"
       }
     },
     {

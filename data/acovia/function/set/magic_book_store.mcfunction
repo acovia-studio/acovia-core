@@ -1,4 +1,4 @@
-data merge entity @n[type=villager,distance=..5] {Invulnerable:true,\
+data merge entity @n[type=minecraft:villager,distance=..5] {Invulnerable:true,\
     Offers:{ \
         Recipes:[\
             {buy:{id:"minecraft:paper",count:16},sell:{id:"minecraft:emerald"},maxUses:256},\

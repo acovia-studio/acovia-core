@@ -3,14 +3,14 @@
   "category": "misc",
   "ingredients": [
     "#minecraft:flowers",
-    "diamond"
+    "minecraft:diamond"
   ],
   "result": {
     "count": 1,
     "id": "minecraft:totem_of_undying",
     "components": {
-      "item_model": "minecraft:torchflower",
-      "item_name": {
+      "minecraft:item_model": "minecraft:torchflower",
+      "minecraft:item_name": {
         "text": "Eroven",
         "color": "gold",
         "shadow_color": [
@@ -23,11 +23,11 @@
       "minecraft:custom_data": {
         "acovia:eroven": true
       },
-      "enchantment_glint_override": true,
-      "death_protection": {
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:death_protection": {
         "death_effects": [
           {
-            "type": "apply_effects",
+            "type": "minecraft:apply_effects",
             "effects": [
               {
                 "id": "minecraft:fire_resistance",
@@ -48,10 +48,10 @@
           }
         ]
       },
-      "equippable": {
+      "minecraft:equippable": {
         "slot": "head",
         "swappable": false,
-        "equip_sound": "block.flowering_azalea.place"
+        "equip_sound": "minecraft:block.flowering_azalea.place"
       }
     }
   }

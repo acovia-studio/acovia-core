@@ -1,9 +1,9 @@
 {
-  "type": "tree",
+  "type": "minecraft:tree",
   "below_trunk_provider": {
     "type": "minecraft:simple",
     "state": {
-      "id": "oak_log"
+      "id": "minecraft:oak_log"
     }
   },
   "trunk_provider": {
@@ -21,19 +21,19 @@
       {
         "weight": 1,
         "data": {
-          "id": "flowering_azalea_leaves"
+          "id": "minecraft:flowering_azalea_leaves"
         }
       },
       {
         "weight": 9,
         "data": {
-          "id": "azalea_leaves"
+          "id": "minecraft:azalea_leaves"
         }
       }
     ]
   },
   "foliage_placer": {
-    "type": "jungle_foliage_placer",
+    "type": "minecraft:jungle_foliage_placer",
     "height": 2,
     "offset": 0,
     "radius": 3
@@ -42,15 +42,15 @@
     "base_height": 16,
     "height_rand_a": 16,
     "height_rand_b": 16,
-    "type": "mega_jungle_trunk_placer"
+    "type": "minecraft:mega_jungle_trunk_placer"
   },
   "root_placer": {
     "trunk_offset_y": {
-      "type": "uniform",
+      "type": "minecraft:uniform",
       "max_inclusive": 32,
       "min_inclusive": 8
     },
-    "type": "mangrove_root_placer",
+    "type": "minecraft:mangrove_root_placer",
     "root_provider": {
       "type": "minecraft:simple",
       "state": {
@@ -79,7 +79,7 @@
   },
   "decorators": [
     {
-      "type": "trunk_vine"
+      "type": "minecraft:trunk_vine"
     },
     {
       "type": "minecraft:alter_ground",
@@ -102,22 +102,22 @@
       }
     },
     {
-      "type": "place_on_ground",
+      "type": "minecraft:place_on_ground",
       "radius": 4,
       "block_state_provider": {
         "type": "minecraft:rule_based",
         "rules": [
           {
             "if_true": {
-              "type": "would_survive",
+              "type": "minecraft:would_survive",
               "state": {
-                "id": "moss_carpet"
+                "id": "minecraft:moss_carpet"
               }
             },
             "then": {
               "type": "minecraft:simple",
               "state": {
-                "id": "moss_carpet"
+                "id": "minecraft:moss_carpet"
               }
             }
           }
@@ -125,7 +125,7 @@
       }
     },
     {
-      "type": "place_on_ground",
+      "type": "minecraft:place_on_ground",
       "radius": 4,
       "tries": 16,
       "block_state_provider": {
@@ -133,15 +133,15 @@
         "rules": [
           {
             "if_true": {
-              "type": "would_survive",
+              "type": "minecraft:would_survive",
               "state": {
-                "id": "flowering_azalea"
+                "id": "minecraft:flowering_azalea"
               }
             },
             "then": {
               "type": "minecraft:simple",
               "state": {
-                "id": "flowering_azalea"
+                "id": "minecraft:flowering_azalea"
               }
             }
           }

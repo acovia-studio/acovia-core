@@ -14,13 +14,13 @@
     "count": 1,
     "id": "minecraft:golden_shovel",
     "components": {
-      "item_name": {
+      "minecraft:item_name": {
         "text": "Make Way Rod",
         "color": "yellow"
       },
-      "item_model": "minecraft:stick",
+      "minecraft:item_model": "minecraft:stick",
       "minecraft:max_stack_size": 1,
-      "unbreakable": {},
+      "minecraft:unbreakable": {},
       "minecraft:tool": {
         "can_destroy_blocks_in_creative": false,
         "default_mining_speed": 0,
@@ -34,11 +34,11 @@
             "correct_for_drops": true
           },
           {
-            "blocks": "#mineable/axe",
+            "blocks": "#minecraft:mineable/axe",
             "correct_for_drops": true
           },
           {
-            "blocks": "#mineable/hoe",
+            "blocks": "#minecraft:mineable/hoe",
             "correct_for_drops": true
           }
         ]

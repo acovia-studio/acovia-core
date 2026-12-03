@@ -1,11 +1,11 @@
 {
   "criteria": {
-    "side_of_death": {
-      "trigger": "used_totem",
+    "use_eroven": {
+      "trigger": "minecraft:used_totem",
       "conditions": {
         "item": {
           "components": {
-            "custom_data": {
+            "minecraft:custom_data": {
               "acovia:eroven": true
             }
           },
@@ -17,6 +17,6 @@
     }
   },
   "rewards": {
-    "function": "acovia:item/on_use_eroven"
+    "function": "acovia:hook/advancement/respawn"
   }
 }

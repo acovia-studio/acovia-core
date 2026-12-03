@@ -1,14 +1,14 @@
 {
-  "type": "tree",
+  "type": "minecraft:tree",
   "config": {
     "below_trunk_provider": {
-      "type": "simple_state_provider",
+      "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "spruce_log"
+        "Name": "minecraft:spruce_log"
       }
     },
     "trunk_provider": {
-      "type": "simple_state_provider",
+      "type": "minecraft:simple_state_provider",
       "state": {
         "Name": "minecraft:spruce_log",
         "Properties": {
@@ -22,19 +22,19 @@
         {
           "weight": 1,
           "data": {
-            "Name": "spruce_leaves"
+            "Name": "minecraft:spruce_leaves"
           }
         },
         {
           "weight": 9,
           "data": {
-            "Name": "spruce_leaves"
+            "Name": "minecraft:spruce_leaves"
           }
         }
       ]
     },
     "foliage_placer": {
-      "type": "jungle_foliage_placer",
+      "type": "minecraft:jungle_foliage_placer",
       "height": 2,
       "offset": 0,
       "radius": 3
@@ -43,17 +43,17 @@
       "base_height": 16,
       "height_rand_a": 16,
       "height_rand_b": 16,
-      "type": "mega_jungle_trunk_placer"
+      "type": "minecraft:mega_jungle_trunk_placer"
     },
     "root_placer": {
       "trunk_offset_y": {
-        "type": "uniform",
+        "type": "minecraft:uniform",
         "max_inclusive": 32,
         "min_inclusive": 8
       },
-      "type": "mangrove_root_placer",
+      "type": "minecraft:mangrove_root_placer",
       "root_provider": {
-        "type": "simple_state_provider",
+        "type": "minecraft:simple_state_provider",
         "state": {
           "Name": "minecraft:spruce_log",
           "Properties": {
@@ -67,7 +67,7 @@
         "max_root_width": 12,
         "muddy_roots_in": [],
         "muddy_roots_provider": {
-          "type": "simple_state_provider",
+          "type": "minecraft:simple_state_provider",
           "state": {
             "Name": "minecraft:dirt"
           }
@@ -80,7 +80,7 @@
     },
     "decorators": [
       {
-        "type": "trunk_vine"
+        "type": "minecraft:trunk_vine"
       },
       {
         "type": "minecraft:alter_ground",
@@ -103,7 +103,7 @@
         }
       },
       {
-        "type": "place_on_ground",
+        "type": "minecraft:place_on_ground",
         "radius": 4,
         "tries": 16,
         "block_state_provider": {
@@ -111,15 +111,15 @@
           "rules": [
             {
               "if_true": {
-                "type": "would_survive",
+                "type": "minecraft:would_survive",
                 "state": {
-                  "Name": "sweet_berry_bush"
+                  "Name": "minecraft:sweet_berry_bush"
                 }
               },
               "then": {
-                "type": "simple_state_provider",
+                "type": "minecraft:simple_state_provider",
                 "state": {
-                  "Name": "sweet_berry_bush"
+                  "Name": "minecraft:sweet_berry_bush"
                 }
               }
             }
@@ -127,7 +127,7 @@
         }
       },
       {
-        "type": "place_on_ground",
+        "type": "minecraft:place_on_ground",
         "radius": 4,
         "tries": 8,
         "block_state_provider": {
@@ -135,15 +135,15 @@
           "rules": [
             {
               "if_true": {
-                "type": "would_survive",
+                "type": "minecraft:would_survive",
                 "state": {
-                  "Name": "firefly_bush"
+                  "Name": "minecraft:firefly_bush"
                 }
               },
               "then": {
-                "type": "simple_state_provider",
+                "type": "minecraft:simple_state_provider",
                 "state": {
-                  "Name": "firefly_bush"
+                  "Name": "minecraft:firefly_bush"
                 }
               }
             }

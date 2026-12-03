@@ -25,14 +25,14 @@
     "minecraft:post_piercing_attack": [
       {
         "effect": {
-          "type": "run_function",
-          "function": "acovia:enchantment/toggle_mob_ai"
+          "type": "minecraft:run_function",
+          "function": "acovia:hook/enchantment/toggle_mob_ai"
         }
       }
     ],
     "minecraft:attributes": [
       {
-        "attribute": "attack_damage",
+        "attribute": "minecraft:attack_damage",
         "operation": "add_multiplied_base",
         "id": "minecraft:attack_damage",
         "amount": -1

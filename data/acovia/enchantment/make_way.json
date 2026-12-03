@@ -25,7 +25,7 @@
     "minecraft:hit_block": [
       {
         "effect": {
-          "type": "replace_block",
+          "type": "minecraft:replace_block",
           "block_state": {
             "type": "minecraft:weighted",
             "entries": [
@@ -43,19 +43,19 @@
               },
               {
                 "data": {
-                  "id": "cracked_stone_bricks"
+                  "id": "minecraft:cracked_stone_bricks"
                 },
                 "weight": 10
               },
               {
                 "data": {
-                  "id": "mossy_cobblestone"
+                  "id": "minecraft:mossy_cobblestone"
                 },
                 "weight": 10
               },
               {
                 "data": {
-                  "id": "stone_bricks"
+                  "id": "minecraft:stone_bricks"
                 },
                 "weight": 20
               }
@@ -68,8 +68,8 @@
           ]
         },
         "requirements": {
-          "type": "match_block",
-          "blocks": "dirt_path"
+          "type": "minecraft:match_block",
+          "blocks": "minecraft:dirt_path"
         }
       }
     ]
