@@ -11,6 +11,6 @@
     "background": "minecraft:block/redstone_block"
   },
   "rewards": {
-    "function": "acovia:hook/advancement/join_acovia"
+    "function": "acovia:hook/new_player_gift"
   }
 }
