@@ -8,6 +8,6 @@
     }
   },
   "rewards": {
-    "function": "acovia:hook/advancement/punishment"
+    "function": "acovia:hook/advancement/border_tip"
   }
 }
