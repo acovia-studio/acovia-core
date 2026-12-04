@@ -22,12 +22,12 @@
               "minecraft:location": {
                 "position": {
                   "x": {
-                    "min": -496,
-                    "max": 496
+                    "min": -512,
+                    "max": 512
                   },
                   "z": {
-                    "min": -496,
-                    "max": 496
+                    "min": -512,
+                    "max": 512
                   }
                 }
               }
