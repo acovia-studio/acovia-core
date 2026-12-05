@@ -1,5 +1,4 @@
 scoreboard objectives add command_poi trigger
-scoreboard objectives remove acovia_restore
 scoreboard players enable @a command_poi
 
 function acovia:cycle/enforce_whitelist
