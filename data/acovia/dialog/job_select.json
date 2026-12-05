@@ -1,0 +1,188 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Select Job",
+    "color": "aqua",
+    "bold": true
+  },
+  "external_title": "Jobs",
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Choose by playstyle: Combat, Gathering, Production, Construction, Exploration, Economy, Support.",
+        "color": "gray"
+      },
+      "width": 340
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "Warrior",
+        "color": "red"
+      },
+      "tooltip": {
+        "text": "Combat: melee, PVP, monster hunting",
+        "color": "gray"
+      },
+      "width": 150,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 64"
+      }
+    },
+    {
+      "label": {
+        "text": "Miner",
+        "color": "gray"
+      },
+      "tooltip": {
+        "text": "Gathering: mining, caves, ores",
+        "color": "gray"
+      },
+      "width": 150,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 65"
+      }
+    },
+    {
+      "label": {
+        "text": "Farmer",
+        "color": "green"
+      },
+      "tooltip": {
+        "text": "Production: farming, animals, food",
+        "color": "gray"
+      },
+      "width": 150,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 66"
+      }
+    },
+    {
+      "label": {
+        "text": "Fisher",
+        "color": "blue"
+      },
+      "tooltip": {
+        "text": "Production: fishing, oceans, supplies",
+        "color": "gray"
+      },
+      "width": 150,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 67"
+      }
+    },
+    {
+      "label": {
+        "text": "Builder",
+        "color": "yellow"
+      },
+      "tooltip": {
+        "text": "Construction: building, decoration, terrain",
+        "color": "gray"
+      },
+      "width": 150,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 68"
+      }
+    },
+    {
+      "label": {
+        "text": "Redstone Engineer",
+        "color": "dark_red"
+      },
+      "tooltip": {
+        "text": "Construction: redstone, automation, machines",
+        "color": "gray"
+      },
+      "width": 150,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 69"
+      }
+    },
+    {
+      "label": {
+        "text": "Explorer",
+        "color": "light_purple"
+      },
+      "tooltip": {
+        "text": "Exploration: ruins, Nether, End",
+        "color": "gray"
+      },
+      "width": 150,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 70"
+      }
+    },
+    {
+      "label": {
+        "text": "Trader",
+        "color": "gold"
+      },
+      "tooltip": {
+        "text": "Economy: villager trading, resources",
+        "color": "gray"
+      },
+      "width": 150,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 71"
+      }
+    },
+    {
+      "label": {
+        "text": "Alchemist",
+        "color": "dark_purple"
+      },
+      "tooltip": {
+        "text": "Support: brewing, enchanting, team support",
+        "color": "gray"
+      },
+      "width": 150,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 72"
+      }
+    },
+    {
+      "label": {
+        "text": "Leave Current Job",
+        "color": "red"
+      },
+      "tooltip": {
+        "text": "Leave your job team and remove the chat prefix.",
+        "color": "gray"
+      },
+      "width": 150,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 95"
+      }
+    }
+  ],
+  "columns": 2,
+  "pause": false,
+  "exit_action": {
+    "label": {
+      "text": "Back to Menu",
+      "color": "white"
+    },
+    "tooltip": {
+      "text": "Return to the control panel.",
+      "color": "gray"
+    },
+    "width": 150,
+    "action": {
+      "type": "show_dialog",
+      "dialog": "acovia:menu"
+    }
+  }
+}

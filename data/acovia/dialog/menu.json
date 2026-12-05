@@ -1,0 +1,59 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "Control Panel",
+    "color": "gold",
+    "bold": true
+  },
+  "external_title": "Control Panel",
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Choose an option.",
+        "color": "gray"
+      },
+      "width": 260
+    }
+  ],
+  "actions": [
+    {
+      "label": {
+        "text": "Jobs",
+        "color": "aqua"
+      },
+      "tooltip": {
+        "text": "Select a job by playstyle.",
+        "color": "gray"
+      },
+      "width": 150,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "acovia:job_select"
+      }
+    },
+    {
+      "label": {
+        "text": "Switch Server",
+        "color": "green"
+      },
+      "tooltip": {
+        "text": "Travel to Acovia or the login server.",
+        "color": "gray"
+      },
+      "width": 150,
+      "action": {
+        "type": "show_dialog",
+        "dialog": "acovia:server_select"
+      }
+    }
+  ],
+  "columns": 2,
+  "pause": false,
+  "exit_action": {
+    "label": {
+      "text": "Close"
+    },
+    "width": 120
+  }
+}

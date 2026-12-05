@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:notice",
+  "title": {
+    "text": "Job Updated",
+    "color": "green",
+    "bold": true
+  },
+  "external_title": "Jobs",
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "text": "Your job has been saved. Open the control panel again to change it.",
+        "color": "gray"
+      },
+      "width": 280
+    }
+  ],
+  "action": {
+    "label": {
+      "text": "OK",
+      "color": "green"
+    },
+    "width": 120
+  },
+  "pause": false
+}

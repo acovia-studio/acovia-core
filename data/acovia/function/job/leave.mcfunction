@@ -1,0 +1,9 @@
+execute if entity @s[team=job_warrior] run return run team leave @s
+execute if entity @s[team=job_miner] run return run team leave @s
+execute if entity @s[team=job_farmer] run return run team leave @s
+execute if entity @s[team=job_fisher] run return run team leave @s
+execute if entity @s[team=job_builder] run return run team leave @s
+execute if entity @s[team=job_redstone] run return run team leave @s
+execute if entity @s[team=job_explorer] run return run team leave @s
+execute if entity @s[team=job_trader] run return run team leave @s
+execute if entity @s[team=job_alchemist] run return run team leave @s
