@@ -85,11 +85,11 @@ The result is a nether star named **Control Panel** with `acovia:control_panel` 
 
 Right-click behavior:
 
-1. The `consume_item` hook checks `acovia:has_control_panel_mainhand` and `acovia:has_control_panel_offhand` while the used stack is still in the hand.
-2. It immediately restores each matching hand from `acovia:item/control_panel` with `loot replace`.
-3. It opens `acovia:menu` with a direct `dialog show`.
+1. Three `consume_item` advancements classify the use by equipment: **mainhand**, **offhand**, or **fallback** when neither hand matches.
+2. Each reward opens `acovia:menu` and schedules its own restore function for the next tick.
+3. The scheduled function finds players carrying the matching advancement criterion, restores the panel with `loot replace` (or `loot give` for the fallback), then revokes that advancement.
 
-No restore score, schedule, or tick dispatch is involved. The hook runs before the consumed stack is decremented, so the restored item stays in the hand and `acovia:control_panel` is never lost. This also avoids macros, a selected-slot scoreboard, and duplicated item components.
+The advancement stays granted for the one tick between use and restore, so it doubles as the pending flag. No tags, no restore scoreboard, and no per-tick polling: `consume_item` is event-driven, so the three advancements are only evaluated when an item is actually consumed. The next-tick restore avoids the item being eaten by the consume itself.
 
 Dialog navigation:
 
