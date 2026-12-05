@@ -1,4 +1,5 @@
 advancement revoke @s only acovia:tick_listener/trigger_command_poi
+
 scoreboard players add @s command_poi 0
 scoreboard players enable @s command_poi
 
