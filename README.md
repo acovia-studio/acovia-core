@@ -86,7 +86,7 @@ The result is a nether star named **Control Panel** with `acovia:control_panel` 
 
 Right-click behavior:
 
-1. The `consume_item` hook records which hand was used in `acovia_restore`.
+1. The `consume_item` hook calls `acovia:hook/query_hand_number`, which records which hand was used in `acovia_restore`.
 2. It opens `acovia:menu` immediately with a direct `dialog show`.
 3. It sets `command_poi` to `32`.
 4. The single tick advancement dispatches `acovia:poi_command/restore_control_panel`, which schedules `acovia:item/restore_scheduled` for 1t; that restores the Control Panel into the same hand (or into the inventory as a fallback).
