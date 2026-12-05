@@ -20,7 +20,7 @@
                     "slot": 0,
                     "item": {
                       "id": "minecraft:diamond",
-                      "count": 64
+                      "count": 24
                     }
                   },
                   {
@@ -33,7 +33,7 @@
                   {
                     "slot": 2,
                     "item": {
-                      "id": "minecraft:bread",
+                      "id": "minecraft:iron_ingot",
                       "count": 64
                     }
                   },
@@ -47,12 +47,46 @@
                   {
                     "slot": 4,
                     "item": {
-                      "id": "minecraft:spruce_log",
-                      "count": 64
+                      "id": "minecraft:firework_rocket",
+                      "count": 64,
+                      "components": {
+                        "minecraft:fireworks": {
+                          "flight_duration": 1,
+                          "explosions": []
+                        }
+                      }
                     }
                   },
                   {
                     "slot": 5,
+                    "item": {
+                      "id": "minecraft:bread",
+                      "count": 64
+                    }
+                  },
+                  {
+                    "slot": 6,
+                    "item": {
+                      "id": "minecraft:coal",
+                      "count": 32
+                    }
+                  },
+                  {
+                    "slot": 7,
+                    "item": {
+                      "id": "minecraft:torch",
+                      "count": 64
+                    }
+                  },
+                  {
+                    "slot": 8,
+                    "item": {
+                      "id": "minecraft:golden_apple",
+                      "count": 8
+                    }
+                  },
+                  {
+                    "slot": 9,
                     "item": {
                       "id": "minecraft:diamond_sword",
                       "count": 1,
@@ -65,7 +99,7 @@
                     }
                   },
                   {
-                    "slot": 6,
+                    "slot": 10,
                     "item": {
                       "id": "minecraft:diamond_pickaxe",
                       "count": 1,
@@ -78,7 +112,7 @@
                     }
                   },
                   {
-                    "slot": 7,
+                    "slot": 11,
                     "item": {
                       "id": "minecraft:diamond_shovel",
                       "count": 1,
@@ -91,7 +125,7 @@
                     }
                   },
                   {
-                    "slot": 8,
+                    "slot": 12,
                     "item": {
                       "id": "minecraft:diamond_axe",
                       "count": 1,
@@ -104,85 +138,7 @@
                     }
                   },
                   {
-                    "slot": 9,
-                    "item": {
-                      "id": "minecraft:diamond_helmet",
-                      "count": 1,
-                      "components": {
-                        "minecraft:enchantments": {
-                          "minecraft:unbreaking": 3,
-                          "minecraft:mending": 1
-                        }
-                      }
-                    }
-                  },
-                  {
-                    "slot": 10,
-                    "item": {
-                      "id": "minecraft:diamond_chestplate",
-                      "count": 1,
-                      "components": {
-                        "minecraft:enchantments": {
-                          "minecraft:unbreaking": 3,
-                          "minecraft:mending": 1
-                        }
-                      }
-                    }
-                  },
-                  {
-                    "slot": 11,
-                    "item": {
-                      "id": "minecraft:diamond_leggings",
-                      "count": 1,
-                      "components": {
-                        "minecraft:enchantments": {
-                          "minecraft:unbreaking": 3,
-                          "minecraft:mending": 1
-                        }
-                      }
-                    }
-                  },
-                  {
-                    "slot": 12,
-                    "item": {
-                      "id": "minecraft:diamond_boots",
-                      "count": 1,
-                      "components": {
-                        "minecraft:enchantments": {
-                          "minecraft:unbreaking": 3,
-                          "minecraft:mending": 1
-                        }
-                      }
-                    }
-                  },
-                  {
                     "slot": 13,
-                    "item": {
-                      "id": "minecraft:elytra",
-                      "count": 1,
-                      "components": {
-                        "minecraft:enchantments": {
-                          "minecraft:unbreaking": 3,
-                          "minecraft:mending": 1
-                        }
-                      }
-                    }
-                  },
-                  {
-                    "slot": 14,
-                    "item": {
-                      "id": "minecraft:shield",
-                      "count": 1,
-                      "components": {
-                        "minecraft:enchantments": {
-                          "minecraft:unbreaking": 3,
-                          "minecraft:mending": 1
-                        }
-                      }
-                    }
-                  },
-                  {
-                    "slot": 15,
                     "item": {
                       "id": "minecraft:bow",
                       "count": 1,
@@ -196,72 +152,122 @@
                     }
                   },
                   {
-                    "slot": 16,
+                    "slot": 14,
                     "item": {
                       "id": "minecraft:arrow",
                       "count": 64
                     }
                   },
                   {
+                    "slot": 15,
+                    "item": {
+                      "id": "minecraft:shield",
+                      "count": 1,
+                      "components": {
+                        "minecraft:enchantments": {
+                          "minecraft:unbreaking": 3,
+                          "minecraft:mending": 1
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "slot": 16,
+                    "item": {
+                      "id": "minecraft:elytra",
+                      "count": 1,
+                      "components": {
+                        "minecraft:enchantments": {
+                          "minecraft:unbreaking": 3,
+                          "minecraft:mending": 1
+                        }
+                      }
+                    }
+                  },
+                  {
                     "slot": 17,
-                    "item": {
-                      "id": "minecraft:torch",
-                      "count": 64
-                    }
-                  },
-                  {
-                    "slot": 18,
-                    "item": {
-                      "id": "minecraft:crafting_table",
-                      "count": 1
-                    }
-                  },
-                  {
-                    "slot": 19,
-                    "item": {
-                      "id": "minecraft:furnace",
-                      "count": 1
-                    }
-                  },
-                  {
-                    "slot": 20,
-                    "item": {
-                      "id": "minecraft:white_bed",
-                      "count": 1
-                    }
-                  },
-                  {
-                    "slot": 21,
-                    "item": {
-                      "id": "minecraft:water_bucket",
-                      "count": 1
-                    }
-                  },
-                  {
-                    "slot": 22,
-                    "item": {
-                      "id": "minecraft:coal",
-                      "count": 32
-                    }
-                  },
-                  {
-                    "slot": 23,
-                    "item": {
-                      "id": "minecraft:golden_apple",
-                      "count": 8
-                    }
-                  },
-                  {
-                    "slot": 24,
                     "item": {
                       "id": "minecraft:ender_pearl",
                       "count": 8
                     }
                   },
                   {
+                    "slot": 18,
+                    "item": {
+                      "id": "minecraft:diamond_helmet",
+                      "count": 1,
+                      "components": {
+                        "minecraft:enchantments": {
+                          "minecraft:unbreaking": 3,
+                          "minecraft:mending": 1
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "slot": 19,
+                    "item": {
+                      "id": "minecraft:diamond_chestplate",
+                      "count": 1,
+                      "components": {
+                        "minecraft:enchantments": {
+                          "minecraft:unbreaking": 3,
+                          "minecraft:mending": 1
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "slot": 20,
+                    "item": {
+                      "id": "minecraft:diamond_leggings",
+                      "count": 1,
+                      "components": {
+                        "minecraft:enchantments": {
+                          "minecraft:unbreaking": 3,
+                          "minecraft:mending": 1
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "slot": 21,
+                    "item": {
+                      "id": "minecraft:diamond_boots",
+                      "count": 1,
+                      "components": {
+                        "minecraft:enchantments": {
+                          "minecraft:unbreaking": 3,
+                          "minecraft:mending": 1
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "slot": 22,
+                    "item": {
+                      "id": "minecraft:crafting_table",
+                      "count": 1
+                    }
+                  },
+                  {
+                    "slot": 23,
+                    "item": {
+                      "id": "minecraft:furnace",
+                      "count": 1
+                    }
+                  },
+                  {
+                    "slot": 24,
+                    "item": {
+                      "id": "minecraft:white_bed",
+                      "count": 1
+                    }
+                  },
+                  {
                     "slot": 25,
                     "item": {
-                      "id": "minecraft:ender_chest",
+                      "id": "minecraft:water_bucket",
                       "count": 1
                     }
                   },
@@ -304,30 +310,6 @@
                     }
                   }
                 ]
-              }
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:item",
-          "name": "minecraft:firework_rocket",
-          "modifier": [
-            {
-              "type": "minecraft:set_count",
-              "count": 64
-            },
-            {
-              "type": "minecraft:set_components",
-              "components": {
-                "minecraft:fireworks": {
-                  "flight_duration": 1,
-                  "explosions": []
-                }
               }
             }
           ]

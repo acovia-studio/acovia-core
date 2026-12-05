@@ -63,7 +63,7 @@ New players have no score at first; the inverted predicate in `trigger_command_p
 3. Unlocks the Control Panel recipe.
 4. Sets `command_poi` to `1` if `acovia:welcome_to_acovia` is already granted, otherwise `2`.
 
-`acovia:hook/new_player_gift` gives the welcome kit from `acovia:item/starter_kit`: a yellow shulker box (with the Control Panel in the last slot) plus 64 flight-duration-1 fireworks. The kit is defined in the loot table, not inline in a `give` command.
+`acovia:hook/new_player_gift` gives the welcome kit from `acovia:item/starter_kit`: a single yellow shulker box containing 24 diamonds, 64 emeralds, 64 iron ingots, one stack of spruce logs, 64 flight-duration-1 fireworks, food, tools, armor, utilities, and the Control Panel in the last slot. Everything is inside the shulker; nothing is dropped directly into the player inventory. The kit is defined in the loot table, not inline in a `give` command.
 
 `acovia:cycle/enforce_whitelist` runs every 20 ticks and keeps scores and game modes in sync:
 
