@@ -23,7 +23,7 @@
         "color": "yellow"
       },
       "tooltip": {
-        "text": "calc.acovia.net:10500 · Return to the login lobby",
+        "text": "Return to the login lobby",
         "color": "gray"
       },
       "width": 120,
@@ -38,7 +38,7 @@
         "color": "aqua"
       },
       "tooltip": {
-        "text": "calc.acovia.net:20500 · Building, strict rules",
+        "text": "Building, strict rules",
         "color": "gray"
       },
       "width": 120,
