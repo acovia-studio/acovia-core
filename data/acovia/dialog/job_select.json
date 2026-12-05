@@ -26,7 +26,7 @@
         "text": "Combat: melee, PVP, monster hunting",
         "color": "gray"
       },
-      "width": 150,
+      "width": 120,
       "action": {
         "type": "run_command",
         "command": "trigger command_poi set 64"
@@ -41,7 +41,7 @@
         "text": "Gathering: mining, caves, ores",
         "color": "gray"
       },
-      "width": 150,
+      "width": 120,
       "action": {
         "type": "run_command",
         "command": "trigger command_poi set 65"
@@ -56,7 +56,7 @@
         "text": "Production: farming, animals, food",
         "color": "gray"
       },
-      "width": 150,
+      "width": 120,
       "action": {
         "type": "run_command",
         "command": "trigger command_poi set 66"
@@ -71,7 +71,7 @@
         "text": "Production: fishing, oceans, supplies",
         "color": "gray"
       },
-      "width": 150,
+      "width": 120,
       "action": {
         "type": "run_command",
         "command": "trigger command_poi set 67"
@@ -86,7 +86,7 @@
         "text": "Construction: building, decoration, terrain",
         "color": "gray"
       },
-      "width": 150,
+      "width": 120,
       "action": {
         "type": "run_command",
         "command": "trigger command_poi set 68"
@@ -101,7 +101,7 @@
         "text": "Construction: redstone, automation, machines",
         "color": "gray"
       },
-      "width": 150,
+      "width": 120,
       "action": {
         "type": "run_command",
         "command": "trigger command_poi set 69"
@@ -116,7 +116,7 @@
         "text": "Exploration: ruins, Nether, End",
         "color": "gray"
       },
-      "width": 150,
+      "width": 120,
       "action": {
         "type": "run_command",
         "command": "trigger command_poi set 70"
@@ -131,7 +131,7 @@
         "text": "Economy: villager trading, resources",
         "color": "gray"
       },
-      "width": 150,
+      "width": 120,
       "action": {
         "type": "run_command",
         "command": "trigger command_poi set 71"
@@ -146,7 +146,7 @@
         "text": "Support: brewing, enchanting, team support",
         "color": "gray"
       },
-      "width": 150,
+      "width": 120,
       "action": {
         "type": "run_command",
         "command": "trigger command_poi set 72"
@@ -161,7 +161,7 @@
         "text": "Leave your job team and remove the chat prefix.",
         "color": "gray"
       },
-      "width": 150,
+      "width": 120,
       "action": {
         "type": "run_command",
         "command": "trigger command_poi set 73"
@@ -179,7 +179,7 @@
       "text": "Return to the control panel.",
       "color": "gray"
     },
-    "width": 150,
+    "width": 120,
     "action": {
       "type": "show_dialog",
       "dialog": "acovia:menu"

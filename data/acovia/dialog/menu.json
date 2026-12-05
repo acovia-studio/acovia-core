@@ -26,7 +26,7 @@
         "text": "Select a job by playstyle.",
         "color": "gray"
       },
-      "width": 150,
+      "width": 120,
       "action": {
         "type": "show_dialog",
         "dialog": "acovia:job_select"
@@ -41,7 +41,7 @@
         "text": "Travel to Acovia or the login server.",
         "color": "gray"
       },
-      "width": 150,
+      "width": 120,
       "action": {
         "type": "show_dialog",
         "dialog": "acovia:server_select"
