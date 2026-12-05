@@ -129,7 +129,7 @@ Jobs are plain scoreboard teams. There is no job tag or job scoreboard; team mem
 | Trader | `71` | `job_trader` | `[Trader]` |
 | Alchemist | `72` | `job_alchemist` | `[Alchemist]` |
 
-`95` is **Leave Current Job**; `73..94` are reserved for future jobs.
+`73` is **Leave Current Job**; `74..95` are reserved for future jobs.
 
 `team join` automatically leaves the previous job team. The team color is reset; only the prefix component is colored.
 
