@@ -89,11 +89,11 @@ Right-click behavior:
 1. The `consume_item` hook records which hand was used in `acovia_restore`.
 2. It opens `acovia:menu` immediately with a direct `dialog show`.
 3. It sets `command_poi` to `32`.
-4. The single tick advancement dispatches `acovia:poi_command/restore_control_panel`, which restores the Control Panel into the same hand (or into the inventory as a fallback).
+4. The single tick advancement dispatches `acovia:poi_command/restore_control_panel`, which schedules `acovia:item/restore_scheduled` for 1t; that restores the Control Panel into the same hand (or into the inventory as a fallback).
 
 Only the restore is delayed. Opening dialogs from the item hook is a direct function call; it does not wait for `command_poi`.
 
-Mainhand and offhand restores use `item replace` with the item components; the inventory fallback uses `loot give` with `acovia:item/control_panel`. This avoids macro functions and a selected-slot scoreboard.
+Mainhand and offhand restores use `item replace` with the item components; the inventory fallback uses `loot give` with `acovia:item/control_panel`. The restore is scheduled 1t so it is guaranteed to run after consumption. This avoids macro functions and a selected-slot scoreboard.
 
 `acovia_restore` values:
 
