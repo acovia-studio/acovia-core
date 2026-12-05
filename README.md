@@ -26,7 +26,7 @@ Each feature owns a block of 32 values, leaving room for future expansion.
 |---:|---|---|
 | `0..31` | Player state | `0` new; `1` whitelisted; `2` non-whitelisted; `3..31` reserved |
 | `32..63` | Control panel | `32` restore; `33..63` reserved |
-| `64..95` | Jobs | `64..72` current jobs; `73..94` future jobs; `95` leave |
+| `64..95` | Jobs | `64..72` current jobs; `73` leave; `74..95` reserved |
 | `96..127` | Server transfer | `96` Acovia; `97` login; `98..127` reserved |
 
 ### Handler mapping
@@ -37,10 +37,10 @@ Each feature owns a block of 32 values, leaving room for future expansion.
 | `0` | `initialize_player` |
 | `32` | `restore_control_panel` |
 | `64..72` | `select_warrior` … `select_alchemist` |
-| `95` | `leave_job` |
+| `73` | `leave_job` |
 | `96` | `switch_to_acovia` |
 | `97` | `switch_to_login` |
-| `3..31`, `33..63`, `73..94`, `98..127` | `reserved_state` |
+| `3..31`, `33..63`, `74..95`, `98..127` | `reserved_state` |
 
 Steady states:
 

@@ -164,7 +164,7 @@
       "width": 150,
       "action": {
         "type": "run_command",
-        "command": "trigger command_poi set 95"
+        "command": "trigger command_poi set 73"
       }
     }
   ],
