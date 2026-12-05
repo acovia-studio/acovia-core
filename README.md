@@ -93,7 +93,7 @@ Right-click behavior:
 
 Only the restore is delayed. Opening dialogs from the item hook is a direct function call; it does not wait for `command_poi`.
 
-Mainhand and offhand restores use `item replace` with the item components; the inventory fallback uses `loot give` with `acovia:item/control_panel`. The restore is scheduled 1t so it is guaranteed to run after consumption. This avoids macro functions and a selected-slot scoreboard.
+Mainhand and offhand restores use `loot replace ... weapon.mainhand|weapon.offhand` from `acovia:item/control_panel`; the inventory fallback uses `loot give`. The restore is scheduled 1t so it is guaranteed to run after consumption. This avoids macro functions, a selected-slot scoreboard, and duplicated item components.
 
 `acovia_restore` values:
 
