@@ -25,7 +25,7 @@ Each feature owns a block of 32 values, leaving room for future expansion.
 | Range | Area | Values |
 |---:|---|---|
 | `0..31` | Player state | `0` new; `1` whitelisted; `2` non-whitelisted; `3..31` reserved |
-| `32..63` | Control panel | `32` restore; `33..63` reserved |
+| `32..63` | Control panel | `32..63` reserved |
 | `64..95` | Jobs | `64..72` current jobs; `73` leave; `74..95` reserved |
 | `96..127` | Server transfer | `96` Acovia; `97` login; `98..127` reserved |
 
@@ -35,12 +35,11 @@ Each feature owns a block of 32 values, leaving room for future expansion.
 |---:|---|
 | `-1` | `migrate_legacy` (legacy score → `1`/`2`) |
 | `0` | `initialize_player` |
-| `32` | `restore_control_panel` |
 | `64..72` | `select_warrior` … `select_alchemist` |
 | `73` | `leave_job` |
 | `96` | `switch_to_acovia` |
 | `97` | `switch_to_login` |
-| `3..31`, `33..63`, `74..95`, `98..127` | `reserved_state` |
+| `3..63`, `74..95`, `98..127` | `reserved_state` |
 
 Steady states:
 
@@ -86,21 +85,11 @@ The result is a nether star named **Control Panel** with `acovia:control_panel` 
 
 Right-click behavior:
 
-1. The `consume_item` hook calls `acovia:hook/query_hand_number`, which records which hand was used in `acovia_restore`.
-2. It opens `acovia:menu` immediately with a direct `dialog show`.
-3. It sets `command_poi` to `32`.
-4. The single tick advancement dispatches `acovia:poi_command/restore_control_panel`, which schedules `acovia:item/restore_scheduled` for 1t; that restores the Control Panel into the same hand (or into the inventory as a fallback).
+1. The `consume_item` hook checks `acovia:has_control_panel_mainhand` and `acovia:has_control_panel_offhand` while the used stack is still in the hand.
+2. It immediately restores each matching hand from `acovia:item/control_panel` with `loot replace`.
+3. It opens `acovia:menu` with a direct `dialog show`.
 
-Only the restore is delayed. Opening dialogs from the item hook is a direct function call; it does not wait for `command_poi`.
-
-Mainhand and offhand restores use `loot replace ... weapon.mainhand|weapon.offhand` from `acovia:item/control_panel`; the inventory fallback uses `loot give`. The restore is scheduled 1t so it is guaranteed to run after consumption. This avoids macro functions, a selected-slot scoreboard, and duplicated item components.
-
-`acovia_restore` values:
-
-- `1`: mainhand
-- `2`: offhand
-- `3`: neither hand matched; give the panel into the inventory
-- `4`: both hands matched; restore both
+No restore score, schedule, or tick dispatch is involved. The hook runs before the consumed stack is decremented, so the restored item stays in the hand and `acovia:control_panel` is never lost. This also avoids macros, a selected-slot scoreboard, and duplicated item components.
 
 Dialog navigation:
 

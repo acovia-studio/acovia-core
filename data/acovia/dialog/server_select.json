@@ -46,29 +46,23 @@
         "type": "run_command",
         "command": "trigger command_poi set 97"
       }
-    },
-    {
-      "label": {
-        "text": "Back to Menu",
-        "color": "white"
-      },
-      "tooltip": {
-        "text": "Return to the control panel.",
-        "color": "gray"
-      },
-      "width": 120,
-      "action": {
-        "type": "show_dialog",
-        "dialog": "acovia:menu"
-      }
     }
   ],
   "columns": 2,
   "pause": false,
   "exit_action": {
     "label": {
-      "text": "Close"
+      "text": "Back to Menu",
+      "color": "white"
     },
-    "width": 120
+    "tooltip": {
+      "text": "Return to the control panel.",
+      "color": "gray"
+    },
+    "width": 120,
+    "action": {
+      "type": "show_dialog",
+      "dialog": "acovia:menu"
+    }
   }
 }

@@ -5,8 +5,6 @@ scoreboard players enable @s command_poi
 execute if score @s command_poi matches 0 run return run function acovia:poi_command/initialize_player
 execute if score @s command_poi matches -1 run return run function acovia:poi_command/migrate_legacy
 
-execute if score @s command_poi matches 32 run return run function acovia:poi_command/restore_control_panel
-
 execute if score @s command_poi matches 64 run return run function acovia:poi_command/select_warrior
 execute if score @s command_poi matches 65 run return run function acovia:poi_command/select_miner
 execute if score @s command_poi matches 66 run return run function acovia:poi_command/select_farmer
