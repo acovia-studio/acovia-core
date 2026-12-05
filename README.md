@@ -25,7 +25,7 @@ Each feature owns a block of 32 values, leaving room for future expansion.
 | Range | Area | Values |
 |---:|---|---|
 | `0..31` | Player state | `0` new; `1` whitelisted; `2` non-whitelisted; `3..31` reserved |
-| `32..63` | Control panel | `32..63` reserved |
+| `32..63` | Control panel | `32` mainhand; `33` offhand; `34` inventory fallback; `35..63` reserved |
 | `64..95` | Jobs | `64..72` current jobs; `73` leave; `74..95` reserved |
 | `96..127` | Server transfer | `96` Acovia; `97` login; `98..127` reserved |
 
@@ -35,11 +35,14 @@ Each feature owns a block of 32 values, leaving room for future expansion.
 |---:|---|
 | `-1` | `migrate_legacy` (legacy score → `1`/`2`) |
 | `0` | `initialize_player` |
+| `32` | `restore_mainhand` |
+| `33` | `restore_offhand` |
+| `34` | `restore_inventory` |
 | `64..72` | `select_warrior` … `select_alchemist` |
 | `73` | `leave_job` |
 | `96` | `switch_to_acovia` |
 | `97` | `switch_to_login` |
-| `3..63`, `74..95`, `98..127` | `reserved_state` |
+| `3..31`, `35..63`, `74..95`, `98..127` | `reserved_state` |
 
 Steady states:
 
@@ -85,11 +88,11 @@ The result is a nether star named **Control Panel** with `acovia:control_panel` 
 
 Right-click behavior:
 
-1. Three `consume_item` advancements classify the use by equipment: **mainhand**, **offhand**, or **fallback** when neither hand matches.
-2. Each reward opens `acovia:menu` and schedules its own restore function for the next tick.
-3. The scheduled function finds players carrying the matching advancement criterion, restores the panel with `loot replace` (or `loot give` for the fallback), then revokes that advancement.
+1. The single `consume_item` advancement calls `acovia:hook/advancement/use_control_panel`.
+2. The hook classifies the hand and sets `command_poi`: mainhand → `32`, offhand → `33`, fallback → `34`; then it opens `acovia:menu`.
+3. The existing single tick advancement dispatches the matching `poi_command/restore_*` handler, which resets `command_poi` and restores the panel with `loot replace` (or `loot give` for the fallback).
 
-The advancement stays granted for the one tick between use and restore, so it doubles as the pending flag. No tags, no restore scoreboard, and no per-tick polling: `consume_item` is event-driven, so the three advancements are only evaluated when an item is actually consumed. The next-tick restore avoids the item being eaten by the consume itself.
+This reuses the existing `command_poi` dispatcher instead of a separate restore scoreboard or tags. The restore runs after the consume has completed, so the panel is not eaten by it.
 
 Dialog navigation:
 

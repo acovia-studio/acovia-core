@@ -1,1 +1,1 @@
-transfer calc.acovia.net 20500
+transfer calc.acovia.net 30500

@@ -19,21 +19,6 @@
   "actions": [
     {
       "label": {
-        "text": "Acovia",
-        "color": "aqua"
-      },
-      "tooltip": {
-        "text": "calc.acovia.net:20500 · Building, strict rules",
-        "color": "gray"
-      },
-      "width": 120,
-      "action": {
-        "type": "run_command",
-        "command": "trigger command_poi set 96"
-      }
-    },
-    {
-      "label": {
         "text": "Login Server",
         "color": "yellow"
       },
@@ -45,6 +30,21 @@
       "action": {
         "type": "run_command",
         "command": "trigger command_poi set 97"
+      }
+    },
+    {
+      "label": {
+        "text": "Acovia",
+        "color": "aqua"
+      },
+      "tooltip": {
+        "text": "calc.acovia.net:20500 · Building, strict rules",
+        "color": "gray"
+      },
+      "width": 120,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 96"
       }
     }
   ],
