@@ -25,7 +25,7 @@ Each feature owns a block of 32 values, leaving room for future expansion.
 | Range | Area | Values |
 |---:|---|---|
 | `0..31` | Player state | `0` new; `1` whitelisted; `2` non-whitelisted; `3..31` reserved |
-| `32..63` | Control panel | `32` mainhand; `33` offhand; `34` inventory fallback; `35..63` reserved |
+| `32..63` | Control panel | reserved |
 | `64..95` | Jobs | `64..72` current jobs; `73` leave; `74..95` reserved |
 | `96..127` | Server transfer | `96` Acovia; `97` login; `98..127` reserved |
 
@@ -34,14 +34,11 @@ Each feature owns a block of 32 values, leaving room for future expansion.
 | Score | Handler |
 |---:|---|
 | `0` | `initialize_player` |
-| `32` | `restore_mainhand` |
-| `33` | `restore_offhand` |
-| `34` | `restore_inventory` |
 | `64..72` | `select_warrior` … `select_alchemist` |
 | `73` | `leave_job` |
 | `96` | `switch_to_acovia` |
 | `97` | `switch_to_login` |
-| `3..31`, `35..63`, `74..95`, `98..127` | `reserved_state` |
+| `3..31`, `32..63`, `74..95`, `98..127` | `reserved_state` |
 
 Steady states:
 
@@ -82,15 +79,16 @@ I D I
 - `I` = iron ingot
 - `D` = diamond
 
-The result is a nether star named **Control Panel** with `acovia:control_panel` custom data.
+The result is an enchanted book with no stored enchantments, named **Control Panel**, with `acovia:control_panel` custom data. It uses `minecraft:item_model: "minecraft:nether_star"`, so it still looks like a nether star.
 
 Right-click behavior:
 
-1. The single `consume_item` advancement calls `acovia:hook/advancement/use_control_panel`.
-2. The hook classifies the hand and sets `command_poi`: mainhand → `32`, offhand → `33`, fallback → `34`; then it opens `acovia:menu`.
-3. The existing single tick advancement dispatches the matching `poi_command/restore_*` handler, which resets `command_poi` and restores the panel with `loot replace` (or `loot give` for the fallback).
+1. The single `consume_item` advancement calls `acovia:hook/advancement/use_control_panel`. It matches the `acovia:control_panel` custom data only; the base item is not checked.
+2. The hook tags the player with `acovia_rearm`, schedules `acovia:item/rearm_control_panel` for the next tick, and opens `acovia:menu`.
+3. `minecraft:use_remainder` replaces the used stack, in the same slot and the same tick, with an inert copy: same item and custom data, but no `consumable`.
+4. `acovia:item/rearm_control_panel` applies the `acovia:armed_control_panel` item modifier to the tagged player's hands, which adds `consumable` and `use_remainder` back, then removes the tag.
 
-This reuses the existing `command_poi` dispatcher instead of a separate restore scoreboard or tags. The restore runs after the consume has completed, so the panel is not eaten by it.
+The re-arm is scoped to the player who just used the panel, so it does not scan the whole player list. The panel never leaves its slot, so nothing is restored through `command_poi` and no pending state can be overwritten by another hook. The remainder is an independent item template that does not inherit the used stack's components, so it cannot point at itself; the re-arm step is what makes the panel reusable. An inert panel cannot be used, so a missed re-arm delays the panel instead of losing it. There is no automatic sweep: if a panel is ever stuck inert (for example, the item left the hand before the re-arm tick, or the player disconnected in that tick), run `function acovia:item/arm_control_panel` as an operator to re-arm every panel held by an online player.
 
 Dialog navigation:
 
