@@ -8,4 +8,4 @@ data merge entity @n[type=minecraft:villager,distance=..5] {Invulnerable:true,\
             {buy:{id:"minecraft:emerald",count:48},buyB:{id:"minecraft:diamond"},sell:{id:"minecraft:enchanted_book",count:12,components:{"minecraft:stored_enchantments":{"acovia:control_ai":1}}},maxUses:256},\
             {buy:{id:"minecraft:emerald",count:48},buyB:{id:"minecraft:diamond"},sell:{id:"minecraft:enchanted_book",count:12,components:{"minecraft:stored_enchantments":{"acovia:make_way":1}}},maxUses:256},\
             {buy:{id:"minecraft:emerald",count:48},buyB:{id:"minecraft:diamond"},sell:{id:"minecraft:enchanted_book",count:12,components:{"minecraft:stored_enchantments":{"acovia:explode":1}}},maxUses:256},\
-            {buy:{id:"minecraft:emerald",count:64},buyB:{id:"minecraft:diamond"},sell:{id:"minecraft:enchanted_book",count:16,components:{"minecraft:stored_enchantments":{"acovia:destroy":1}}},maxUses:0}]}}
+            {buy:{id:"minecraft:emerald",count:64},buyB:{id:"minecraft:diamond"},sell:{id:"minecraft:enchanted_book",count:16,components:{"minecraft:stored_enchantments":{"acovia:destroy":1}}},maxUses:256}]}}
