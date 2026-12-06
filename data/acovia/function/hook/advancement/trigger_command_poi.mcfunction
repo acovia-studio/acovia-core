@@ -3,7 +3,6 @@ advancement revoke @s only acovia:tick_listener/trigger_command_poi
 scoreboard players enable @s command_poi
 
 execute if score @s command_poi matches 0 run return run function acovia:poi_command/initialize_player
-execute if score @s command_poi matches -1 run return run function acovia:poi_command/migrate_legacy
 
 execute if score @s command_poi matches 32 run return run function acovia:poi_command/restore_mainhand
 execute if score @s command_poi matches 33 run return run function acovia:poi_command/restore_offhand
