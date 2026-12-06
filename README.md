@@ -33,7 +33,6 @@ Each feature owns a block of 32 values, leaving room for future expansion.
 
 | Score | Handler |
 |---:|---|
-| `-1` | `migrate_legacy` (legacy score → `1`/`2`) |
 | `0` | `initialize_player` |
 | `32` | `restore_mainhand` |
 | `33` | `restore_offhand` |
@@ -49,19 +48,18 @@ Steady states:
 - Whitelisted players stay at `1`.
 - Initialized non-whitelisted players stay at `2`.
 - `0` is the transient new-player state.
-- Legacy `-1` scores are migrated to `1`/`2` by `migrate_legacy`.
-- Every other value is a one-shot hook and resets to `1` after its command function.
+- Every other value is a one-shot hook and resets to `1` for whitelisted players or `2` for non-whitelisted players after its command function.
 
-New players have no score at first; the inverted predicate in `trigger_command_poi` matches them, and the dispatcher sets `command_poi` to `0` before initialization.
+New players have no score at first; the inverted predicate in `trigger_command_poi` matches them, and the dispatcher's `scoreboard players enable @s command_poi` creates a `0` score before initialization.
 
 ## New Player Flow
 
 `acovia:poi_command/initialize_player`:
 
-1. Sets adventure mode.
+1. Sets `command_poi` to `1` if `acovia:welcome_to_acovia` is granted, otherwise `2` (via `reserved_state`).
 2. Enables `command_poi`.
 3. Unlocks the Control Panel recipe.
-4. Sets `command_poi` to `1` if `acovia:welcome_to_acovia` is already granted, otherwise `2`.
+4. Non-whitelisted players are set to adventure mode; whitelisted players are set to survival.
 
 `acovia:hook/new_player_gift` gives the welcome kit from `acovia:item/starter_kit`: a single yellow shulker box containing 24 diamonds, 64 emeralds, 64 iron ingots, one stack of spruce logs, 64 flight-duration-1 fireworks, food, tools, armor, utilities, and the Control Panel in the last slot. Everything is inside the shulker; nothing is dropped directly into the player inventory. The kit is defined in the loot table, not inline in a `give` command.
 
