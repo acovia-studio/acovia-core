@@ -67,7 +67,7 @@
           "minecraft:max_stack_size": 1,
           "minecraft:enchantment_glint_override": true,
           "minecraft:custom_data": {
-            "acovia:control_panel": true
+            "acovia:control_panel_temp": true
           },
           "minecraft:item_model": "minecraft:nether_star"
         }

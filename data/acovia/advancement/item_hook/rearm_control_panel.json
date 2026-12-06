@@ -7,7 +7,7 @@
           {
             "components": {
               "minecraft:custom_data": {
-                "acovia:control_panel": true
+                "acovia:control_panel_temp": true
               }
             }
           }
