@@ -84,11 +84,11 @@ The result is an enchanted book with no stored enchantments, named **Control Pan
 Right-click behavior:
 
 1. The single `consume_item` advancement calls `acovia:hook/advancement/use_control_panel`. It matches the `acovia:control_panel` custom data only; the base item is not checked.
-2. The hook tags the player with `acovia_rearm`, schedules `acovia:item/rearm_control_panel` for the next tick, and opens `acovia:menu`.
-3. `minecraft:use_remainder` replaces the used stack, in the same slot and the same tick, with an inert copy: same item and custom data, but no `consumable`.
-4. `acovia:item/rearm_control_panel` applies the `acovia:armed_control_panel` item modifier to the tagged player's hands, which adds `consumable` and `use_remainder` back, then removes the tag.
+2. The hook opens `acovia:menu`.
+3. `minecraft:use_remainder` replaces the used stack, in the same slot and the same tick, with an unarmed copy: the same item and custom data, but no `consumable` and no `use_remainder`.
+4. When the engine writes that copy into the inventory, the `minecraft:inventory_changed` advancement fires in the same player tick. Its hook applies `acovia:rearm_control_panel`, a `minecraft:filtered` item modifier that matches any stack carrying `acovia:control_panel`, to the whole inventory.
 
-The re-arm is scoped to the player who just used the panel, so it does not scan the whole player list. The panel never leaves its slot, so nothing is restored through `command_poi` and no pending state can be overwritten by another hook. The remainder is an independent item template that does not inherit the used stack's components, so it cannot point at itself; the re-arm step is what makes the panel reusable. An inert panel cannot be used, so a missed re-arm delays the panel instead of losing it. The re-arm fallback is tag-scoped, not a full-player sweep: `load` re-arms every online panel after a restart/reload, and `enforce_whitelist` re-arms players still tagged `acovia_rearm` every 20 ticks (covers a disconnect during that tick). If a panel is still stuck inert, an operator can run `function acovia:item/arm_control_panel` to re-arm every panel held by an online player. `command_poi == 0` remains the single source of truth for "not initialized"; `/trigger command_poi set 0` re-runs the idempotent initialization.
+There is no tag and no `schedule`: the re-arm happens in the same tick as the use. Because the filter matches any Control Panel, the same trigger also upgrades panels made by older versions and fixes a panel that was moved to another slot; a panel dropped or stored in a container re-arms as soon as it is picked back into an inventory. `load` also runs `acovia:item/arm_control_panel` after a restart/reload to repair anything that was already in an inventory. The unarmed copy has no `consumable`, so it cannot be consumed or lost while unarmed. `command_poi == 0` remains the single source of truth for "not initialized"; `/trigger command_poi set 0` re-runs the idempotent initialization.
 
 Dialog navigation:
 
