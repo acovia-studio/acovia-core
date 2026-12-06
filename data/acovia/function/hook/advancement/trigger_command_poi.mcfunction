@@ -15,7 +15,7 @@ execute if score @s command_poi matches 71 run return run function acovia:poi_co
 execute if score @s command_poi matches 72 run return run function acovia:poi_command/select_alchemist
 execute if score @s command_poi matches 73 run return run function acovia:poi_command/leave_job
 
-execute if score @s command_poi matches 96 run return run function acovia:poi_command/switch_to_acovia
+execute if score @s command_poi matches 96 run return run function acovia:poi_command/switch_to_kasomi
 execute if score @s command_poi matches 97 run return run function acovia:poi_command/switch_to_login
 
 function acovia:poi_command/reserved_state

@@ -27,7 +27,7 @@ Each feature owns a block of 32 values, leaving room for future expansion.
 | `0..31` | Player state | `0` new; `1` whitelisted; `2` non-whitelisted; `3..31` reserved |
 | `32..63` | Control panel | reserved |
 | `64..95` | Jobs | `64..72` current jobs; `73` leave; `74..95` reserved |
-| `96..127` | Server transfer | `96` Acovia; `97` login; `98..127` reserved |
+| `96..127` | Server transfer | `96` Kasomi; `97` login; `98..127` reserved |
 
 ### Handler mapping
 
@@ -36,7 +36,7 @@ Each feature owns a block of 32 values, leaving room for future expansion.
 | `0` | `initialize_player` |
 | `64..72` | `select_warrior` … `select_alchemist` |
 | `73` | `leave_job` |
-| `96` | `switch_to_acovia` |
+| `96` | `switch_to_kasomi` |
 | `97` | `switch_to_login` |
 | `3..31`, `32..63`, `74..95`, `98..127` | `reserved_state` |
 
@@ -99,7 +99,7 @@ The dialog buttons:
 
 - Main menu: **Jobs** / **Switch Server**
 - Jobs: nine job buttons and **Leave Current Job**
-- Server: **Acovia** / **Login Server**
+- Server: **Kasomi** / **Login Server**
 
 ## Jobs
 
@@ -125,7 +125,7 @@ Jobs are plain scoreboard teams. There is no job tag or job scoreboard; team mem
 
 Server transfers use:
 
-- `96` → `acovia:poi_command/switch_to_acovia` → `acovia:transfer/acovia`
+- `96` → `acovia:poi_command/switch_to_kasomi` → `acovia:transfer/kasomi` (30500)
 - `97` → `acovia:poi_command/switch_to_login` → `acovia:transfer/login`
 
 Requirements:
