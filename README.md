@@ -60,7 +60,7 @@ New players have no score at first; the inverted predicate in `trigger_command_p
 
 `acovia:hook/new_player_gift` gives the welcome kit from `acovia:item/starter_kit`: a single yellow shulker box containing 24 diamonds, 64 emeralds, 64 iron ingots, one stack of spruce logs, 64 flight-duration-1 fireworks, food, tools, armor, utilities, and the Control Panel in the last slot. Everything is inside the shulker; nothing is dropped directly into the player inventory. The kit is defined in the loot table, not inline in a `give` command.
 
-`acovia:cycle/20t` runs every 20 ticks. It keeps scores and game modes in sync, and retries any pending Control Panel restore:
+`acovia:cycle/20t` runs every 20 ticks and keeps scores and game modes in sync:
 
 - Non-whitelisted (`2`) players remain visitors.
 - Whitelisted (`1`) players are returned to survival if needed.
@@ -79,16 +79,16 @@ I D I
 - `I` = iron ingot
 - `D` = diamond
 
-The result is an enchanted book with no stored enchantments, named **Control Panel**, with `acovia:control_panel` custom data. It uses `minecraft:item_model: "minecraft:nether_star"`, so it still looks like a nether star.
+The result is an enchanted book with no stored enchantments, named **Control Panel**, with `acovia:control_panel` custom data, a zero-second `consumable`, and a `use_remainder` that returns an unarmed `acovia:control_panel_temp` copy. It uses `minecraft:item_model: "minecraft:nether_star"`, so it still looks like a nether star.
 
 Right-click behavior:
 
 1. The single `consume_item` advancement calls `acovia:hook/advancement/use_control_panel`. It matches the `acovia:control_panel` custom data only; the base item is not checked.
 2. The hook opens `acovia:menu`.
-3. For players in survival or adventure, the hook calls `acovia:item/mark_restore`. It first clears any restore tags left over from an earlier missed schedule, then checks which hand actually holds the panel at that moment (mainhand first, then offhand) and tags that hand. The hook then schedules `acovia:item/restore_panels` for the next tick.
-4. The server consumes the used stack after the trigger. On the next tick `acovia:item/restore_panels` dispatches to `acovia:item/restore_mainhand`, `acovia:item/restore_offhand` or `acovia:item/restore_no_slot`; each removes its own tag. If the tagged hand is still empty it puts the panel back with `loot replace`; if the hand is occupied it gives the panel to the inventory instead. The `no_slot` branch always gives to the inventory.
+3. `minecraft:use_remainder` replaces the used stack with an unarmed copy: the same item, name, lore and model, but custom data `acovia:control_panel_temp` and no `consumable` or `use_remainder`.
+4. The `minecraft:inventory_changed` advancement fires for that copy. Its hook applies `acovia:rearm_control_panel`, a `minecraft:filtered` item modifier matching `acovia:control_panel_temp`, to the whole inventory; `acovia:armed_control_panel` restores the armed item.
 
-The restore is deferred by one tick because the engine overwrites the used slot when it finishes the use; in the normal case the panel therefore returns to the same hand slot. The hand is decided from the item predicates at use time. The scheduled function only visits players carrying one of the restore tags, so it does no work for anyone else. A 20-tick pass in `acovia:cycle/20t` retries any leftover restore tag, so a missed one-tick schedule is recovered; if the target hand is occupied by then, the panel goes to the inventory instead of overwriting it. Creative players are skipped because creative items are not consumed; restoring would duplicate the panel. The panel is always a normal, fully armed item: there is no transient "unarmed" copy and no re-arm-by-item-modifier step. Dropping, storing or moving the panel does not change its data. The recipe, the `acovia:item/control_panel` loot table (used by `give_control_panel`) and the starter kit all use the same item definition. `command_poi == 0` remains the single source of truth for "not initialized"; `/trigger command_poi set 0` re-runs the idempotent initialization.
+The re-arm happens in the same player tick as the use. The armed item carries `acovia:control_panel`, so it does not match the `_temp` filter and cannot trigger a loop. A `_temp` panel that is dropped or stored in a container is unarmed while outside the inventory, but it re-arms as soon as it is picked back into an inventory. `load` also runs `acovia:item/arm_control_panel` after a restart/reload to re-arm anything already in an inventory. The unarmed copy has no `consumable`, so it cannot be consumed; while unarmed it is inert and re-arms when picked up. The recipe, the `acovia:item/control_panel` loot table (used by `give_control_panel`) and the starter kit all use the same armed definition. `command_poi == 0` remains the single source of truth for "not initialized"; `/trigger command_poi set 0` re-runs the idempotent initialization.
 
 Dialog navigation:
 
