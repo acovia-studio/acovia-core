@@ -12,8 +12,9 @@ function acovia:biome/apply with storage acovia:biome args
 
 scoreboard players add biome_poi z0 64
 execute if score biome_poi z1 matches 512.. run scoreboard players add biome_poi x0 64
+execute if score biome_poi z1 matches 512.. run scoreboard players set biome_poi z0 -512
+
 execute if score biome_poi x1 matches 512.. run function acovia:biome/stop
 execute if score biome_poi x1 matches 512.. run return 0
-execute if score biome_poi z1 matches 512.. run scoreboard players set biome_poi z0 -512
 
 schedule function acovia:biome/step 1t
