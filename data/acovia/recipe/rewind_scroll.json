@@ -19,7 +19,7 @@
       "minecraft:consumable": {
         "animation": "bow",
         "sound": {
-          "sound_id": ""
+          "sound_id": "acovia:empty"
         },
         "has_consume_particles": false,
         "consume_seconds": 2,
