@@ -32,4 +32,4 @@ team modify job_trader prefix [{"text":"[Trader]","color":"gold"},{"text":" ","c
 
 team add job_alchemist
 team modify job_alchemist color reset
-team modify job_alchemist prefix [{"text":"[Alchemist]","color":"dark_purple"},{"text":" ","color":"white"}]
+team modify job_alchemist prefix [{"text":"[Alchemist]","color":"aqua"},{"text":" ","color":"white"}]
