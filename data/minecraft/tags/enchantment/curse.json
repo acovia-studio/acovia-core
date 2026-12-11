@@ -1,7 +1,6 @@
 {
   "values": [
     "minecraft:binding_curse",
-    "minecraft:vanishing_curse",
-    "acovia:control_ai"
+    "minecraft:vanishing_curse"
   ]
 }

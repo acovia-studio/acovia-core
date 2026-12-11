@@ -27,28 +27,19 @@
     "minecraft:hit_block": [
       {
         "effect": {
-          "type": "minecraft:all_of",
-          "effects": [
-            {
-              "type": "minecraft:explode",
-              "large_particle": {
-                "type": "minecraft:lava"
-              },
-              "small_particle": {
-                "type": "minecraft:lava"
-              },
-              "radius": 4,
-              "damage_type": "minecraft:player_explosion",
-              "attribute_to_user": true,
-              "sound": "minecraft:entity.generic.explode",
-              "block_interaction": "none",
-              "create_fire": true
-            },
-            {
-              "type": "minecraft:run_function",
-              "function": "acovia:hook/enchantment/explode_arrow"
-            }
-          ]
+          "type": "minecraft:explode",
+          "large_particle": {
+            "type": "minecraft:lava"
+          },
+          "small_particle": {
+            "type": "minecraft:lava"
+          },
+          "radius": 4,
+          "damage_type": "minecraft:player_explosion",
+          "attribute_to_user": true,
+          "sound": "minecraft:entity.generic.explode",
+          "block_interaction": "none",
+          "create_fire": true
         },
         "requirements": {
           "type": "minecraft:entity_properties",
@@ -66,26 +57,17 @@
     "minecraft:post_attack": [
       {
         "effect": {
-          "type": "minecraft:all_of",
-          "effects": [
-            {
-              "type": "minecraft:explode",
-              "large_particle": {
-                "type": "minecraft:lava"
-              },
-              "small_particle": {
-                "type": "minecraft:lava"
-              },
-              "radius": 4,
-              "sound": "minecraft:entity.generic.explode",
-              "block_interaction": "none",
-              "create_fire": true
-            },
-            {
-              "type": "minecraft:run_function",
-              "function": "acovia:hook/enchantment/explode_arrow"
-            }
-          ]
+          "type": "minecraft:explode",
+          "large_particle": {
+            "type": "minecraft:lava"
+          },
+          "small_particle": {
+            "type": "minecraft:lava"
+          },
+          "radius": 4,
+          "sound": "minecraft:entity.generic.explode",
+          "block_interaction": "none",
+          "create_fire": true
         },
         "affected": "victim",
         "enchanted": "attacker",

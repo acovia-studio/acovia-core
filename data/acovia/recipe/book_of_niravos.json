@@ -13,9 +13,6 @@
       "minecraft:rarity": "epic",
       "minecraft:item_model": "minecraft:enchanted_book",
       "minecraft:enchantment_glint_override": false,
-      "minecraft:enchantments": {
-        "acovia:imprison": 1
-      },
       "minecraft:custom_data": {
         "acovia:permission": true
       },

@@ -13,14 +13,16 @@
     "base": 25,
     "per_level_above_first": 12
   },
-  "supported_items": [
-    "minecraft:golden_shovel"
-  ],
+  "supported_items": "#shovels",
   "primary_items": [],
   "slots": [
     "mainhand"
   ],
-  "exclusive_set": [],
+  "exclusive_set": [
+    "minecraft:efficiency",
+    "minecraft:fortune",
+    "minecraft:silk_touch"
+  ],
   "effects": {
     "minecraft:hit_block": [
       {
