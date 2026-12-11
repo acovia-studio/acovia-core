@@ -24,6 +24,14 @@
     "minecraft:silk_touch"
   ],
   "effects": {
+    "minecraft:attributes": [
+      {
+        "id": "acovia:make_way",
+        "attribute": "minecraft:mining_efficiency",
+        "amount": 0,
+        "operation": "add_multiplied_base"
+      }
+    ],
     "minecraft:hit_block": [
       {
         "effect": {

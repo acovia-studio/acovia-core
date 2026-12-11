@@ -36,6 +36,23 @@
             }
           }
         }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "acovia:hook/enchantment/clear_self"
+        },
+        "requirements": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "nbt": {
+              "item": {
+                "id": "minecraft:arrow"
+              }
+            }
+          }
+        }
       }
     ],
     "minecraft:post_attack": [
