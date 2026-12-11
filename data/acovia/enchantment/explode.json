@@ -29,10 +29,10 @@
         "effect": {
           "type": "minecraft:explode",
           "large_particle": {
-            "type": "minecraft:lava"
+            "type": "minecraft:explosion_emitter"
           },
           "small_particle": {
-            "type": "minecraft:lava"
+            "type": "minecraft:explosion_emitter"
           },
           "radius": 4,
           "damage_type": "minecraft:player_explosion",

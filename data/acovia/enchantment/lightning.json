@@ -22,8 +22,8 @@
     "minecraft:hit_block": [
       {
         "effect": {
-          "type": "minecraft:run_function",
-          "function": "acovia:hook/enchantment/lightning_hit_block"
+          "type": "minecraft:summon_entity",
+          "entity": "minecraft:lightning_bolt"
         },
         "requirements": {
           "type": "minecraft:entity_properties",
@@ -41,8 +41,8 @@
     "minecraft:post_attack": [
       {
         "effect": {
-          "type": "minecraft:run_function",
-          "function": "acovia:hook/enchantment/strike_lightning"
+          "type": "minecraft:summon_entity",
+          "entity": "minecraft:lightning_bolt"
         },
         "affected": "victim",
         "enchanted": "attacker",
