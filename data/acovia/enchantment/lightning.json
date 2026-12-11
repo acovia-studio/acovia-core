@@ -19,34 +19,6 @@
     "mainhand"
   ],
   "effects": {
-    "minecraft:hit_block": [
-      {
-        "effect": {
-          "type": "minecraft:summon_entity",
-          "entity": "minecraft:lightning_bolt"
-        },
-        "requirements": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:entity_type": "#minecraft:arrows"
-          }
-        }
-      },
-      {
-        "effect": {
-          "type": "minecraft:run_function",
-          "function": "acovia:hook/enchantment/clear_self"
-        },
-        "requirements": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:entity_type": "#minecraft:arrows"
-          }
-        }
-      }
-    ],
     "minecraft:post_attack": [
       {
         "effect": {
