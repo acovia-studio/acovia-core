@@ -18,7 +18,9 @@
       "minecraft:max_stack_size": 1,
       "minecraft:consumable": {
         "animation": "bow",
-        "sound": "minecraft:intentionally_empty",
+        "sound": {
+          "sound_id": ""
+        },
         "has_consume_particles": false,
         "consume_seconds": 2,
         "on_consume_effects": [
