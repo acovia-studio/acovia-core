@@ -66,11 +66,7 @@
                   "text": "ETERNITY",
                   "color": "#af0000",
                   "obfuscated": true,
-                  "strikethrough": true,
-                  "click_event": {
-                    "action": "run_command",
-                    "command": "function acovia:hook/enchantment/imprison_target"
-                  }
+                  "strikethrough": true
                 }
               ]
             ]
