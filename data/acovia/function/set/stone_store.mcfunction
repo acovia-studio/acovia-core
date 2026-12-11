@@ -8,8 +8,8 @@ data merge entity @n[type=minecraft:villager,distance=..5] {Invulnerable:true,Vi
     {buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:sand",count:12},maxUses:256},\
     {buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:gravel",count:12},maxUses:256},\
     {buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:smooth_stone",count:12},maxUses:256},\
-    {buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:white_concrete",count:12}},\
-    {buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:black_concrete",count:12}},\
-    {buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:deepslate",count:12}},\
-    {buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:cobbled_deepslate",count:12}}\
+    {buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:white_concrete",count:12},maxUses:256},\
+    {buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:black_concrete",count:12},maxUses:256},\
+    {buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:deepslate",count:12},maxUses:256},\
+    {buy:{id:"minecraft:emerald",count:1},sell:{id:"minecraft:cobbled_deepslate",count:12},maxUses:256}\
 ]}}

@@ -60,10 +60,10 @@ New players have no score at first; the inverted predicate in `trigger_command_p
 
 `acovia:hook/new_player_gift` gives the welcome kit from `acovia:item/starter_kit`: a single yellow shulker box containing 24 diamonds, 64 emeralds, 64 iron ingots, one stack of spruce logs, 64 flight-duration-1 fireworks, food, tools, armor, utilities, and the Control Panel in the last slot. Everything is inside the shulker; nothing is dropped directly into the player inventory. The kit is defined in the loot table, not inline in a `give` command.
 
-`acovia:cycle/20t` runs every 20 ticks and keeps scores and game modes in sync:
+`acovia:cycle/20t` runs every 20 ticks and keeps visitors in adventure mode:
 
-- Non-whitelisted (`2`) players remain visitors.
-- Whitelisted (`1`) players are returned to survival if needed.
+- Non-whitelisted players are set to adventure mode and shown the visitor action bar.
+- Whitelisted players are not forced into a game mode here; `new_player_gift` sets survival when the player joins.
 - The `welcome_to_acovia` advancement is the soft whitelist source of truth.
 
 ## Control Panel
