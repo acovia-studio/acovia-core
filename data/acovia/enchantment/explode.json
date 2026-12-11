@@ -39,7 +39,7 @@
           "attribute_to_user": true,
           "sound": "minecraft:entity.generic.explode",
           "block_interaction": "none",
-          "create_fire": true
+          "create_fire": false
         },
         "requirements": {
           "type": "minecraft:entity_properties",
@@ -67,7 +67,7 @@
           "radius": 4,
           "sound": "minecraft:entity.generic.explode",
           "block_interaction": "none",
-          "create_fire": true
+          "create_fire": false
         },
         "affected": "victim",
         "enchanted": "attacker",
