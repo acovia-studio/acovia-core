@@ -29,11 +29,7 @@
           "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "nbt": {
-              "item": {
-                "id": "minecraft:arrow"
-              }
-            }
+            "minecraft:entity_type": "#minecraft:arrows"
           }
         }
       },
@@ -46,11 +42,7 @@
           "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "nbt": {
-              "item": {
-                "id": "minecraft:arrow"
-              }
-            }
+            "minecraft:entity_type": "#minecraft:arrows"
           }
         }
       }
