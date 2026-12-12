@@ -24,45 +24,6 @@
   ],
   "exclusive_set": [],
   "effects": {
-    "minecraft:hit_block": [
-      {
-        "effect": {
-          "type": "minecraft:explode",
-          "large_particle": {
-            "type": "minecraft:explosion_emitter"
-          },
-          "small_particle": {
-            "type": "minecraft:explosion_emitter"
-          },
-          "radius": 4,
-          "damage_type": "minecraft:player_explosion",
-          "attribute_to_user": true,
-          "sound": "minecraft:entity.generic.explode",
-          "block_interaction": "none",
-          "create_fire": false
-        },
-        "requirements": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:entity_type": "#minecraft:arrows"
-          }
-        }
-      },
-      {
-        "effect": {
-          "type": "minecraft:run_function",
-          "function": "acovia:hook/enchantment/clear_self"
-        },
-        "requirements": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:entity_type": "#minecraft:arrows"
-          }
-        }
-      }
-    ],
     "minecraft:post_attack": [
       {
         "effect": {
