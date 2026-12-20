@@ -19,11 +19,26 @@
   "actions": [
     {
       "label": {
-        "text": "Login Server",
-        "color": "yellow"
+        "text": "Acovia:Currently",
+        "color": "gray"
       },
       "tooltip": {
-        "text": "Return to the login lobby",
+        "text": "You are currently on this server.",
+        "color": "gray"
+      },
+      "width": 120,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 96"
+      }
+    },
+    {
+      "label": {
+        "text": "Kasomi",
+        "color": "white"
+      },
+      "tooltip": {
+        "text": "Building, strict rules",
         "color": "gray"
       },
       "width": 120,
@@ -34,17 +49,32 @@
     },
     {
       "label": {
-        "text": "Kasomi",
-        "color": "aqua"
+        "text": "Create",
+        "color": "white"
       },
       "tooltip": {
-        "text": "Building, strict rules",
+        "text": "A server focused on Create.",
         "color": "gray"
       },
       "width": 120,
       "action": {
         "type": "run_command",
-        "command": "trigger command_poi set 96"
+        "command": "trigger command_poi set 98"
+      }
+    },
+    {
+      "label": {
+        "text": "Login",
+        "color": "white"
+      },
+      "tooltip": {
+        "text": "Return to the login lobby",
+        "color": "gray"
+      },
+      "width": 120,
+      "action": {
+        "type": "run_command",
+        "command": "trigger command_poi set 99"
       }
     }
   ],

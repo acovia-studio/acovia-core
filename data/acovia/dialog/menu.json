@@ -20,7 +20,7 @@
     {
       "label": {
         "text": "Jobs",
-        "color": "aqua"
+        "color": "white"
       },
       "tooltip": {
         "text": "Select a job by playstyle.",
@@ -35,7 +35,7 @@
     {
       "label": {
         "text": "Switch Server",
-        "color": "green"
+        "color": "white"
       },
       "tooltip": {
         "text": "Travel to Acovia or the login server.",
